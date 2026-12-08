@@ -1,0 +1,13 @@
+[package]
+name = "RustyVLC"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+crossbeam-channel = "0.5.17"
+eframe = "0.38.0"
+env_logger = "0.11.12"
+ffmpeg-next = "9.1.0"
+log = "0.4.35"
+rfd = "0.18.0"
